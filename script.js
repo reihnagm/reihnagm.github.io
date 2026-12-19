@@ -1,5 +1,6 @@
 // Footer year
-document.getElementById('year').textContent = new Date().getFullYear();
+const year = document.getElementById('year');
+if (year) year.textContent = new Date().getFullYear();
 
 // Mobile nav toggle
 const nav = document.getElementById('nav');
